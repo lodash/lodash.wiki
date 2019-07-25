@@ -9,7 +9,7 @@ Below are some of the ones that stand out. For a more thorough guide check out
 * Underscore `_.all` is Lodash `_.every`
 * Underscore `_.compose` is Lodash `_.flowRight`
 * Underscore `_.contains` is Lodash `_.includes`
-* Underscore `_.each` doesn’t allow exiting by returning `false`
+* Underscore `_.each` doesn’t allow exiting by returning `false` is Lodash `_.forEach`
 * Underscore `_.findWhere` is Lodash `_.find`
 * Underscore `_.flatten` is deep by default while Lodash is shallow
 * Underscore `_.indexOf` with 3rd parameter `undefined` is Lodash `_.indexOf`

@@ -12,7 +12,7 @@ A summary of differences between various [custom builds](https://lodash.com/cust
      `_.isString`, `_.isUndefined`, `_.iteratee`, `_.keys`, `_.last`, `_.map`,
      `_.matches`, `_.max`, `_.min`, `_.mixin`, `_.negate`, `_.noConflict`, `_.noop`,
      `_.once`, `_.pick`, `_.reduce`, `_.result`, `_.size`, `_.slice`, `_.some`,
-     `_.sortBy`, `_.tap`, `_.thru`, `_.toArray`, `_.uniqueId`, `_#value`, & `_.values`
+     `_.sortBy`, `_.tap`, `_.thru`, `_.toArray`, `_.uniqueId`, `_.value`, & `_.values`
    - Limitations
       - No `_.matchesProperty` iteratee shorthand
       - No deep property path support

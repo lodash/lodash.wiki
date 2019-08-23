@@ -17,6 +17,7 @@
    * Minify & gzip modules *(will use a .gz loader)*
    * Move `lodash/fp` back to `lodash-fp` _(35% savings)_
    * Possibly move browser/core monolithic bundles to a separate package
+ * `camelCase`, `startCase`, `upperCase`, `kebabCase`, `lowerCase` and `snakeCase` do not deburr letters
 
 ### Implemented
 

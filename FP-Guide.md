@@ -197,7 +197,7 @@ Methods with unchanged argument orders:<br>
 `concat`, `difference`, `divide`, `eq`, `gt`,
 `gte`, `isEqual`, `lt`, `lte`, `matchesProperty`,
 `merge`, `multiply`, `overArgs`, `partial`, `partialRight`,
-`propertyOf`, `random`, `range`, `rangeRight`, `subtract`,
+`random`, `range`, `rangeRight`, `subtract`,
 `zip`, `zipObject`, & `zipObjectDeep`
 
 Methods with custom argument orders:<br>

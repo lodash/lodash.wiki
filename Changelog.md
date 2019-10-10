@@ -9,29 +9,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## <sub>v1.1.2</sub>
 #### _October 9, 2019_ — [Diff](https://source.vertace.com/Vertace/MemberDetails-API/compare/v1.1.1...v1.1.2)
-### Removed
+##### Removed
 - Booth agent create endpoint
 
 ## <sub>v1.1.1</sub>
 #### _October 4, 2019_ — [Diff](https://source.vertace.com/Vertace/MemberDetails-API/compare/v1.1.0...v1.1.1)
-## Added
+##### Added
 -   Find member by Voter ID
 -   Missing boothagent routes
-## Changed
+##### Changed
 -   Find by Voter ID function will find by both raw voter id and formatted id
-## Fixed
+##### Fixed
 -   Memory leak in tamil suggestion api
 
 ## <sub>v1.1.0</sub>
 #### _October 4, 2019_ — [Diff](https://source.vertace.com/Vertace/MemberDetails-API/compare/v1.0.22...v1.1.0)
-### Added
+#### Added
 -   Booth agent features
 
 ## <sub>v1.0.22</sub>
 #### September 25, 2019_ — [Diff](https://source.vertace.com/Vertace/MemberDetails-API/compare/v1.0.21...v1.0.22)
-## Added
+##### Added
 -   CHANGELOG.md
 -   Script to delete all branches not on remote
-## Changed
+##### Changed
 -   Use ShowSubAreas to toggle between including/not including children areas in postings filter API
 -   District Report count also include counts of children areas individually

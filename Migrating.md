@@ -25,7 +25,7 @@ Below are some of the ones that stand out. For a more thorough guide check out
 * Underscore `_.pairs` is Lodash `_.toPairs`
 * Underscore `_.pick` by a predicate is Lodash `_.pickBy`
 * Underscore `_.pluck` is Lodash `_.map`
-* Underscore `_.uniq` by an `iteratee` is Lodash `_.uniqBy`
+* Underscore `_.uniq` by an `iteratee` is Lodash `_.uniqBy`. `_.uniq` with the `isSorted` parameter = true is Lodash `_.sortedUniq` (or Lodash `_.sortedUniqBy` when using an iteree).
 * Underscore `_.where` is Lodash `_.filter`
 * Underscore `_.isFinite` doesn’t align with `Number.isFinite`<br>
   (e.g. `_.isFinite('1')` returns `true` in Underscore but `false` in Lodash)

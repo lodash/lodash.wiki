@@ -12,7 +12,7 @@ Below are some of the ones that stand out. For a more thorough guide check out
 * Underscore `_.each` doesn’t allow exiting by returning `false` is Lodash `_.forEach`
 * Underscore `_.findWhere` is Lodash `_.find`
 * Underscore `_.flatten` is deep by default while Lodash is shallow
-* Underscore `_.groupBy`'s iteratee receives the arguments `value, indexNumber`, while Lodash `_.groupBy`'s iteratee receives only the argument `value`
+* Underscore `_.groupBy`'s iteratee receives the arguments `value`, `indexNumber`, and `originalArray`, while Lodash `_.groupBy`'s iteratee receives only the argument `value`
 * Underscore `_.indexOf` with 3rd parameter `undefined` is Lodash `_.indexOf`
 * Underscore `_.indexOf` with 3rd parameter `true` is Lodash `_.sortedIndexOf`
 * Underscore `_.indexBy` is Lodash `_.keyBy`

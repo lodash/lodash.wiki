@@ -19,7 +19,7 @@ _.defaults({ 'a': 2, 'b': 2 })({ 'a': 1 });
 var fp = _.noConflict();
 
 _.defaults({ 'a': 1 }, { 'a': 2, 'b': 2 });
-// ➜ { 'a': 1, 'b': 2 }
+// ➜ { 'a': 2, 'b': 2 }
 fp.defaults({ 'a': 2, 'b': 2 })({ 'a': 1 });
 // ➜ { 'a': 1, 'b': 2 }
 </script>

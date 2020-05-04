@@ -330,7 +330,7 @@ _.gt(_, 2)(5);
 ## Chaining
 
 The `lodash/fp` module **does not** convert chain sequence methods. See
-[Izaak Schroeder’s article](https://medium.com/making-internets/why-using-chain-is-a-mistake-9bc1f80d51ba)
+[Izaak Schroeder’s article](https://medium.com/bootstart/why-using-chain-is-a-mistake-9bc1f80d51ba)
 on using functional composition as an alternative to method chaining.
 
 ## Convert

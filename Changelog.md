@@ -2,6 +2,15 @@ See the [v4.0.0 release notes](https://github.com/lodash/lodash/releases/tag/4.0
 Use [lodash-migrate](https://www.npmjs.com/package/lodash-migrate), [lodash-codemods](https://www.npmjs.com/package/lodash-codemods), &
 [eslint-plugin-lodash](https://www.npmjs.com/package/eslint-plugin-lodash) to help migrate pre-4 lodash code to the latest release.
 
+## <sub>v4.17.19</sub>
+#### _July 8, 2020_ - [Diff](https://github.com/lodash/lodash/compare/4.17.15...4.17.19) - [Docs](https://github.com/lodash/lodash/blob/4.17.19/doc/README.md)
+
+  * Short circuit sortedIndexBy methods for empty arrays
+  * Fix _.isEqual returning different results depending on parameter order for circular references
+  * Fix _.orderBy to accept iteratee path arrays
+  * Sanitize sourceURL so it cannot affect evaled code
+  * Fix prototype pollution in _.zipObjectDeep
+
 ## <sub>v4.17.15</sub>
 #### _July 17, 2019_ — [Diff](https://github.com/lodash/lodash/compare/4.17.14-npm...4.17.15-npm) — [Docs](https://github.com/lodash/lodash/blob/4.17.15/doc/README.md)
 

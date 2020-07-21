@@ -3,7 +3,7 @@ Use [lodash-migrate](https://www.npmjs.com/package/lodash-migrate), [lodash-code
 [eslint-plugin-lodash](https://www.npmjs.com/package/eslint-plugin-lodash) to help migrate pre-4 lodash code to the latest release.
 
 ## <sub>v4.17.19</sub>
-#### _July 8, 2020_ - [Diff](https://github.com/lodash/lodash/compare/4.17.15...4.17.19) - [Docs](https://github.com/lodash/lodash/blob/4.17.19/doc/README.md)
+#### _July 8, 2020_ — [Diff](https://github.com/lodash/lodash/compare/4.17.15...4.17.19) — [Docs](https://github.com/lodash/lodash/blob/4.17.19/doc/README.md)
 
   * Short circuit sortedIndexBy methods for empty arrays
   * Fix _.isEqual returning different results depending on parameter order for circular references

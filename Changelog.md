@@ -2,14 +2,22 @@ See the [v4.0.0 release notes](https://github.com/lodash/lodash/releases/tag/4.0
 Use [lodash-migrate](https://www.npmjs.com/package/lodash-migrate), [lodash-codemods](https://www.npmjs.com/package/lodash-codemods), &
 [eslint-plugin-lodash](https://www.npmjs.com/package/eslint-plugin-lodash) to help migrate pre-4 lodash code to the latest release.
 
+
+## <sub>v4.17.20</sub>
+#### _August 14, 2020_ — [Diff](https://github.com/lodash/lodash/compare/4.17.19...4.17.20) — [Docs](https://github.com/lodash/lodash/blob/4.17.20/doc/README.md)
+
+  * Fixed issue with dependencies mapping
+  * Ensured modularized files were up to date
+
 ## <sub>v4.17.19</sub>
 #### _July 8, 2020_ — [Diff](https://github.com/lodash/lodash/compare/4.17.15...4.17.19) — [Docs](https://github.com/lodash/lodash/blob/4.17.19/doc/README.md)
 
-  * Short circuit sortedIndexBy methods for empty arrays
-  * Fix _.isEqual returning different results depending on parameter order for circular references
-  * Fix _.orderBy to accept iteratee path arrays
-  * Sanitize sourceURL so it cannot affect evaled code
-  * Fix prototype pollution in _.zipObjectDeep
+  * Allowed `_.sortedIndexBy` methods to short-circuit for empty arrays
+  * Ensured `_.orderBy` accepts iteratee path arrays
+  * Ensured `_.isEqual` returns accurate results without depending on parameter order for circular references
+  * Sanitized `sourceURL` in `_.template`
+  * Fix [prototype pollution](https://hackerone.com/reports/712065) bug in `_.zipObjectDeep`
+  * Note: releases of 4.17.16 to 4.17.18 of the lodash npm package were corrupted; please update to more recent versions
 
 ## <sub>v4.17.15</sub>
 #### _July 17, 2019_ — [Diff](https://github.com/lodash/lodash/compare/4.17.14-npm...4.17.15-npm) — [Docs](https://github.com/lodash/lodash/blob/4.17.15/doc/README.md)

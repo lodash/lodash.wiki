@@ -7,7 +7,7 @@ Use [lodash-migrate](https://www.npmjs.com/package/lodash-migrate), [lodash-code
 #### _August 14, 2020_ — [Diff](https://github.com/lodash/lodash/compare/4.17.19...4.17.20) — [Docs](https://github.com/lodash/lodash/blob/4.17.20/doc/README.md)
 
   * Fixed issue with dependencies mapping
-  * Ensured modularized files were up to date
+  * Ensured modularized files in the lodash package are up to date
 
 ## <sub>v4.17.19</sub>
 #### _July 8, 2020_ — [Diff](https://github.com/lodash/lodash/compare/4.17.15...4.17.19) — [Docs](https://github.com/lodash/lodash/blob/4.17.19/doc/README.md)

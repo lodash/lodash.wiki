@@ -1,4 +1,4 @@
-### v5.0.0 (~2019)
+### v5.0.0 (~2021)
 
  * Discontinue [lodash-cli](https://www.npmjs.com/package/lodash-cli) in favor of bundling with [webpack](https://www.npmjs.com/package/webpack)
  * Discontinue [per method packages](https://www.npmjs.com/browse/keyword/lodash-modularized) in favor of modular [lodash](https://www.npmjs.com/package/lodash)

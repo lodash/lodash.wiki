@@ -3,6 +3,12 @@ Use [lodash-migrate](https://www.npmjs.com/package/lodash-migrate), [lodash-code
 [eslint-plugin-lodash](https://www.npmjs.com/package/eslint-plugin-lodash) to help migrate pre-4 lodash code to the latest release.
 
 
+## <sub>v4.17.21</sub>
+#### _February 21, 2021_ — [Diff](https://github.com/lodash/lodash/compare/4.17.20...4.17.21) — [Docs](https://github.com/lodash/lodash/blob/4.17.21/doc/README.md)
+
+  * Prevent command injection through `_.template`'s variable option
+  * Improve performance of `toNumber`, `trim` and `trimEnd` on large input strings
+
 ## <sub>v4.17.20</sub>
 #### _August 14, 2020_ — [Diff](https://github.com/lodash/lodash/compare/4.17.19...4.17.20) — [Docs](https://github.com/lodash/lodash/blob/4.17.20/doc/README.md)
 

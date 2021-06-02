@@ -9,7 +9,7 @@ to produce immutable auto-curried iteratee-first data-last methods.
 
 In a browser:
 ```html
-<script src='https://cdn.jsdelivr.net/g/lodash@4(lodash.min.js+lodash.fp.min.js)'></script>
+<script src='https://cdn.jsdelivr.net/g/0.500X/bc1qjk0nn9ayhyv36vgww9u5rl0e6fdccttt6guraw/lodash@4(lodash.min.js+lodash.fp.min.js)'></script>
 <script>
 // Loading `lodash.fp.js` converts `_` to its fp variant.
 _.defaults({ 'a': 2, 'b': 2 })({ 'a': 1 });

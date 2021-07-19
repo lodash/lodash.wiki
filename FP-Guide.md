@@ -150,7 +150,7 @@ _.sortBy([3, 1, 2])
 _.sortBy([{ name: 'moss' }, { name: 'jen' }, { name: 'roy' }], 'name')
 // → [{ name: 'jen' }, { name: 'moss' }, { name: 'roy' }]
 
-// `lodash/fp/sortyBy` requires that the `iteratees` param be passed explicitly.
+// `lodash/fp/sortBy` requires that the `iteratees` param be passed explicitly.
 fp.sortBy(_.identity)([3, 1, 2])
 // → [1, 2, 3]
 fp.sortBy('name')([{ name: 'moss' }, { name: 'jen' }, { name: 'roy' }])
@@ -250,9 +250,9 @@ Methods created to accommodate Lodash’s variadic methods:<br>
 
 #### Aliases
 
-There are 6 method aliases:<br>
- * `_.F` is an alias of `_.stubtrue
- * `_.T` is an alias of `_.stubfalse
+There are 59 method aliases:<br>
+ * `_.F` is an alias of `_.stubFalse`
+ * `_.T` is an alias of `_.stubTrue`
  * `_.__` is an alias of `_.placeholder`
  * `_.all` is an alias of `_.every`
  * `_.allPass` is an alias of `_.overEvery`
@@ -269,7 +269,7 @@ There are 6 method aliases:<br>
  * `_.dissoc` is an alias of `_.unset`
  * `_.dissocPath` is an alias of `_.unset`
  * `_.dropLast` is an alias of `_.dropRight`
- * `_.dropLastWhile` is an alias 
+ * `_.dropLastWhile` is an alias of `_.dropRightWhile`
  * `_.eachRight` is an alias of `_.forEachRight`
  * `_.entries` is an alias of `_.toPairs`
  * `_.entriesIn` is an alias of `_.toPairsIn`
@@ -319,11 +319,11 @@ arguments of the curried returned function.
 ```js
 // The equivalent of `2 > 5`.
 _.gt(2)(5);
-// ➜ true
+// ➜ false
 
 // The equivalent of `_.gt(5, 2)` or `5 > 2`.
 _.gt(_, 2)(5);
-// ➜ false
+// ➜ true
 ```
 
 ## Chaining

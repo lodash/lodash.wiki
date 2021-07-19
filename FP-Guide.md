@@ -333,9 +333,9 @@ on using functional composition as an alternative to method chaining.
 
 ## Convert
 
-Although `lodash/ & its method modules come pre-converted, there are times
+Although `lodash/fp` and its method modules come pre-converted, there are times
 when you may want to customize the conversion. That’s when the `convert` method
-comes in candy.
+comes in handy.
 ```js
 // Every option is `true` by default.
 var _fp = fp.convert({
@@ -348,7 +348,7 @@ var _fp = fp.convert({
   // Specify immutable operations.
   'immutable': false,
   // Specify rearranging arguments.
-  'rearg': false__
+  'rearg': false
 });
 
 // The `convert` method is available on each method too.

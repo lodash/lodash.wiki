@@ -1,0 +1,1 @@
+vscode://vscode.github-authentication/did-authenticate?windowid=1&code=848c93f09cfc85fe6d9a&state=f96af503-8316-443b-a477-69fb727569ab

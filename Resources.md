@@ -37,3 +37,5 @@ A list of community created podcasts, posts, & videos about Lodash.
   - [Optimizations & builds](https://vimeo.com/44154601)
   - [Origins](https://vimeo.com/44154600)
   - [Introduction](https://vimeo.com/44154599)
+  - [Javascript courses](https://skillcombo.com/topic/javascript/)
+

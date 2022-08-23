@@ -608,128 +608,128 @@ Use [lodash-migrate](https://www.npmjs.com/package/lodash-migrate), [lodash-code
 ##### Notable Changes
 
  * Core build
-  - 4 kB (gzipped) core build (64 methods; Backbone ≥ v1.3.0 compatible)<br>
-    `_.assignIn`, `_.before`, `_.bind`, `_.chain`, `_.clone`, `_.compact`, `_.concat`,
-    `_.create`, `_.defaults`, `_.defer`, `_.delay`, `_.each`, `_.escape`, `_.every`,
-    `_.filter`, `_.find`, `_.first`, `_.flatten`, `_.flattenDeep`, `_.forEach`,
-    `_.has`, `_.head`, `_.identity`, `_.indexOf`, `_.isArguments`, `_.isArray`,
-    `_.isBoolean`, `_.isDate`, `_.isEmpty`, `_.isEqual`, `_.isFinite`, `_.isFunction`,
-    `_.isNaN`, `_.isNull`, `_.isNumber`, `_.isObject`, `_.isRegExp`, `_.isString`,
-    `_.isUndefined`, `_.iteratee`, `_.keys`, `_.last`, `_.map`, `_.matches`, `_max`,
-    `_.min`, `_.mixin`, `_.negate`, `_.noConflict`, `_.noop`, `_.once`, `_.pick`,
-    `_.reduce`, `_.result`, `_.size`, `_.slice`, `_.some`, `_.sortBy`, `_.tap`,
-    `_.thru`, `_.toArray`, `_.uniqueId`, `_#value`, & `_.values`
-  - Reduced functionality:
-    - Cloning only supports arrays & `Object` objects
-    - Iteratee shorthand for `_.matchesProperty` is removed
-    - Lazy evaluation is removed
-    - Placeholder support is removed
-    - Support for deep property paths is removed
-    - Support for maps, sets, & typed arrays is removed
+   - 4 kB (gzipped) core build (64 methods; Backbone ≥ v1.3.0 compatible)<br>
+     `_.assignIn`, `_.before`, `_.bind`, `_.chain`, `_.clone`, `_.compact`, `_.concat`,
+     `_.create`, `_.defaults`, `_.defer`, `_.delay`, `_.each`, `_.escape`, `_.every`,
+     `_.filter`, `_.find`, `_.first`, `_.flatten`, `_.flattenDeep`, `_.forEach`,
+     `_.has`, `_.head`, `_.identity`, `_.indexOf`, `_.isArguments`, `_.isArray`,
+     `_.isBoolean`, `_.isDate`, `_.isEmpty`, `_.isEqual`, `_.isFinite`, `_.isFunction`,
+     `_.isNaN`, `_.isNull`, `_.isNumber`, `_.isObject`, `_.isRegExp`, `_.isString`,
+     `_.isUndefined`, `_.iteratee`, `_.keys`, `_.last`, `_.map`, `_.matches`, `_max`,
+     `_.min`, `_.mixin`, `_.negate`, `_.noConflict`, `_.noop`, `_.once`, `_.pick`,
+     `_.reduce`, `_.result`, `_.size`, `_.slice`, `_.some`, `_.sortBy`, `_.tap`,
+     `_.thru`, `_.toArray`, `_.uniqueId`, `_#value`, & `_.values`
+   - Reduced functionality:
+     - Cloning only supports arrays & `Object` objects
+     - Iteratee shorthand for `_.matchesProperty` is removed
+     - Lazy evaluation is removed
+     - Placeholder support is removed
+     - Support for deep property paths is removed
+     - Support for maps, sets, & typed arrays is removed 
 
  * Added 80 methods
-  - 22 array methods:<br>
-   [_.concat](https://lodash.com/docs#concat), [_.differenceBy](https://lodash.com/docs#differenceBy),
-   [_.differenceWith](https://lodash.com/docs#differenceWith), [_.fromPairs](https://lodash.com/docs#fromPairs),
-   [_.intersectionBy](https://lodash.com/docs#intersectionBy), [_.intersectionWith](https://lodash.com/docs#intersectionWith),
-   [_.join](https://lodash.com/docs#join), [_.pullAll](https://lodash.com/docs#pullAll),
-   [_.pullAllBy](https://lodash.com/docs#pullAllBy), [_.reverse](https://lodash.com/docs#reverse),
-   [_.sortedIndexBy](https://lodash.com/docs#sortedIndexBy), [_.sortedIndexOf](https://lodash.com/docs#sortedIndexOf),
-   [_.sortedLastIndexBy](https://lodash.com/docs#sortedLastIndexBy), [_.sortedLastIndexOf](https://lodash.com/docs#sortedLastIndexOf),
-   [_.sortedUniq](https://lodash.com/docs#sortedUniq), [_.sortedUniqBy](https://lodash.com/docs#sortedUniqBy),
-   [_.unionBy](https://lodash.com/docs#unionBy), [_.unionWith](https://lodash.com/docs#unionWith),
-   [_.uniqBy](https://lodash.com/docs#uniqBy), [_.uniqWith](https://lodash.com/docs#uniqWith),
-   [_.xorBy](https://lodash.com/docs#xorBy), & [_.xorWith](https://lodash.com/docs#xorWith)
+   - 22 array methods:<br>
+    [_.concat](https://lodash.com/docs#concat), [_.differenceBy](https://lodash.com/docs#differenceBy),
+    [_.differenceWith](https://lodash.com/docs#differenceWith), [_.fromPairs](https://lodash.com/docs#fromPairs),
+    [_.intersectionBy](https://lodash.com/docs#intersectionBy), [_.intersectionWith](https://lodash.com/docs#intersectionWith),
+    [_.join](https://lodash.com/docs#join), [_.pullAll](https://lodash.com/docs#pullAll),
+    [_.pullAllBy](https://lodash.com/docs#pullAllBy), [_.reverse](https://lodash.com/docs#reverse),
+    [_.sortedIndexBy](https://lodash.com/docs#sortedIndexBy), [_.sortedIndexOf](https://lodash.com/docs#sortedIndexOf),
+    [_.sortedLastIndexBy](https://lodash.com/docs#sortedLastIndexBy), [_.sortedLastIndexOf](https://lodash.com/docs#sortedLastIndexOf),
+    [_.sortedUniq](https://lodash.com/docs#sortedUniq), [_.sortedUniqBy](https://lodash.com/docs#sortedUniqBy),
+    [_.unionBy](https://lodash.com/docs#unionBy), [_.unionWith](https://lodash.com/docs#unionWith),
+    [_.uniqBy](https://lodash.com/docs#uniqBy), [_.uniqWith](https://lodash.com/docs#uniqWith),
+    [_.xorBy](https://lodash.com/docs#xorBy), & [_.xorWith](https://lodash.com/docs#xorWith)
 
-  - 18 lang methods:<br>
-   [_.cloneDeepWith](https://lodash.com/docs#cloneDeepWith), [_.cloneWith](https://lodash.com/docs#cloneWith),
-   [_.eq](https://lodash.com/docs#eq), [_.isArrayLike](https://lodash.com/docs#isArrayLike),
-   [_.isArrayLikeObject](https://lodash.com/docs#isArrayLikeObject), [_.isEqualWith](https://lodash.com/docs#isEqualWith),
-   [_.isInteger](https://lodash.com/docs#isInteger), [_.isLength](https://lodash.com/docs#isLength),
-   [_.isMatchWith](https://lodash.com/docs#isMatchWith), [_.isNil](https://lodash.com/docs#isNil),
-   [_.isObjectLike](https://lodash.com/docs#isObjectLike), [_.isSafeInteger](https://lodash.com/docs#isSafeInteger),
-   [_.isSymbol](https://lodash.com/docs#isSymbol), [_.toInteger](https://lodash.com/docs#toInteger),
-   [_.toLength](https://lodash.com/docs#toLength), [_.toNumber](https://lodash.com/docs#toNumber),
-   [_.toSafeInteger](https://lodash.com/docs#toSafeInteger), & [_.toString](https://lodash.com/docs#toString)
+   - 18 lang methods:<br>
+    [_.cloneDeepWith](https://lodash.com/docs#cloneDeepWith), [_.cloneWith](https://lodash.com/docs#cloneWith),
+    [_.eq](https://lodash.com/docs#eq), [_.isArrayLike](https://lodash.com/docs#isArrayLike),
+    [_.isArrayLikeObject](https://lodash.com/docs#isArrayLikeObject), [_.isEqualWith](https://lodash.com/docs#isEqualWith),
+    [_.isInteger](https://lodash.com/docs#isInteger), [_.isLength](https://lodash.com/docs#isLength),
+    [_.isMatchWith](https://lodash.com/docs#isMatchWith), [_.isNil](https://lodash.com/docs#isNil),
+    [_.isObjectLike](https://lodash.com/docs#isObjectLike), [_.isSafeInteger](https://lodash.com/docs#isSafeInteger),
+    [_.isSymbol](https://lodash.com/docs#isSymbol), [_.toInteger](https://lodash.com/docs#toInteger),
+    [_.toLength](https://lodash.com/docs#toLength), [_.toNumber](https://lodash.com/docs#toNumber),
+    [_.toSafeInteger](https://lodash.com/docs#toSafeInteger), & [_.toString](https://lodash.com/docs#toString)
 
-  - 13 object methods:<br>
-   [_.assignIn](https://lodash.com/docs#assignIn), [_.assignInWith](https://lodash.com/docs#assignInWith),
-   [_.assignWith](https://lodash.com/docs#assignWith), [_.functionsIn](https://lodash.com/docs#functionsIn),
-   [_.hasIn](https://lodash.com/docs#hasIn), [_.invoke](https://lodash.com/docs#invoke),
-   [_.mergeWith](https://lodash.com/docs#mergeWith), [_.omitBy](https://lodash.com/docs#omitBy),
-   [_.pickBy](https://lodash.com/docs#pickBy), [_.setWith](https://lodash.com/docs#setWith),
-   [_.toPairs](https://lodash.com/docs#toPairs), [_.toPairsIn](https://lodash.com/docs#toPairsIn), &
-   [_.unset](https://lodash.com/docs#unset)
+   - 13 object methods:<br>
+    [_.assignIn](https://lodash.com/docs#assignIn), [_.assignInWith](https://lodash.com/docs#assignInWith),
+    [_.assignWith](https://lodash.com/docs#assignWith), [_.functionsIn](https://lodash.com/docs#functionsIn),
+    [_.hasIn](https://lodash.com/docs#hasIn), [_.invoke](https://lodash.com/docs#invoke),
+    [_.mergeWith](https://lodash.com/docs#mergeWith), [_.omitBy](https://lodash.com/docs#omitBy),
+    [_.pickBy](https://lodash.com/docs#pickBy), [_.setWith](https://lodash.com/docs#setWith),
+    [_.toPairs](https://lodash.com/docs#toPairs), [_.toPairsIn](https://lodash.com/docs#toPairsIn), &
+    [_.unset](https://lodash.com/docs#unset)
 
-  - 8 string methods:<br>
-   [_.lowerCase](https://lodash.com/docs#lowerCase), [_.lowerFirst](https://lodash.com/docs#lowerFirst),
-   [_.replace](https://lodash.com/docs#replace), [_.split](https://lodash.com/docs#split),
-   [_.upperCase](https://lodash.com/docs#upperCase), [_.upperFirst](https://lodash.com/docs#upperFirst),
-   [_.toLower](https://lodash.com/docs#toLower), & [_.toUpper](https://lodash.com/docs#toUpper)
+   - 8 string methods:<br>
+    [_.lowerCase](https://lodash.com/docs#lowerCase), [_.lowerFirst](https://lodash.com/docs#lowerFirst),
+    [_.replace](https://lodash.com/docs#replace), [_.split](https://lodash.com/docs#split),
+    [_.upperCase](https://lodash.com/docs#upperCase), [_.upperFirst](https://lodash.com/docs#upperFirst),
+    [_.toLower](https://lodash.com/docs#toLower), & [_.toUpper](https://lodash.com/docs#toUpper)
 
-  - 8 utility methods:<br>
-   [_.cond](https://lodash.com/docs#cond), [_.conforms](https://lodash.com/docs#conforms),
-   [_.nthArg](https://lodash.com/docs#nthArg), [_.over](https://lodash.com/docs#over),
-   [_.overEvery](https://lodash.com/docs#overEvery), [_.overSome](https://lodash.com/docs#overSome),
-   [_.rangeRight](https://lodash.com/docs#rangeRight), & [_.toPath](https://lodash.com/docs#toPath)
+   - 8 utility methods:<br>
+    [_.cond](https://lodash.com/docs#cond), [_.conforms](https://lodash.com/docs#conforms),
+    [_.nthArg](https://lodash.com/docs#nthArg), [_.over](https://lodash.com/docs#over),
+    [_.overEvery](https://lodash.com/docs#overEvery), [_.overSome](https://lodash.com/docs#overSome),
+    [_.rangeRight](https://lodash.com/docs#rangeRight), & [_.toPath](https://lodash.com/docs#toPath)
 
-  - 4 math methods:<br>
-   [_.maxBy](https://lodash.com/docs#maxBy), [_.mean](https://lodash.com/docs#mean),
-   [_.minBy](https://lodash.com/docs#minBy), & [_.sumBy](https://lodash.com/docs#sumBy)
+   - 4 math methods:<br>
+    [_.maxBy](https://lodash.com/docs#maxBy), [_.mean](https://lodash.com/docs#mean),
+    [_.minBy](https://lodash.com/docs#minBy), & [_.sumBy](https://lodash.com/docs#sumBy)
 
-  - 2 collection methods:<br>
-   [_.flatMap](https://lodash.com/docs#flatMap) (see [v4.2.0](#v420)) & [_.sampleSize](https://lodash.com/docs#sampleSize)
+   - 2 collection methods:<br>
+    [_.flatMap](https://lodash.com/docs#flatMap) (see [v4.2.0](#v420)) & [_.sampleSize](https://lodash.com/docs#sampleSize)
 
-  - 2 function methods:<br>
-   [_.flip](https://lodash.com/docs#flip) & [_.unary](https://lodash.com/docs#unary)
+   - 2 function methods:<br>
+    [_.flip](https://lodash.com/docs#flip) & [_.unary](https://lodash.com/docs#unary)
 
-  - 2 number methods:<br>
-   [_.clamp](https://lodash.com/docs#clamp) & [_.subtract](https://lodash.com/docs#subtract)
+   - 2 number methods:<br>
+    [_.clamp](https://lodash.com/docs#clamp) & [_.subtract](https://lodash.com/docs#subtract)
 
-  - 1 chain method:<br>
-   [_#next](https://lodash.com/docs#prototype-next)
+   - 1 chain method:<br>
+    [_#next](https://lodash.com/docs#prototype-next)
 
  * Added 3 aliases
-  - Added `_.extend` as an alias of `_.assignIn`
-  - Added `_.extendWith` as an alias of `_.assignInWith`
-  - Added `_.first` as an alias of `_.head`
+   - Added `_.extend` as an alias of `_.assignIn`
+   - Added `_.extendWith` as an alias of `_.assignInWith`
+   - Added `_.first` as an alias of `_.head`
 
  * Removed 17 aliases
-  - Removed `_.all` in favor of `_.every`
-  - Removed `_.any` in favor of `_.some`
-  - Removed `_.backflow` in favor of `_.flowRight`
-  - Removed `_.callback` in favor of `_.iteratee`
-  - Removed `_.collect` in favor of `_.map`
-  - Removed `_.compose` in favor of `_.flowRight`
-  - Removed `_.contains` in favor of `_.includes`
-  - Removed `_.detect` in favor of `_.find`
-  - Removed `_.foldl` in favor of `_.reduce`
-  - Removed `_.foldr` in favor of `_.reduceRight`
-  - Removed `_.include` in favor of `_.includes`
-  - Removed `_.inject` in favor of `_.reduce`
-  - Removed `_.methods` in favor of `_.functions`
-  - Removed `_.object` in favor of `_.fromPairs` or `_.zipObject`
-  - Removed `_#run` in favor of `_#value`
-  - Removed `_.select` in favor of `_.filter`
-  - Removed `_.unique` in favor of `_.uniq` instead
+   - Removed `_.all` in favor of `_.every`
+   - Removed `_.any` in favor of `_.some`
+   - Removed `_.backflow` in favor of `_.flowRight`
+   - Removed `_.callback` in favor of `_.iteratee`
+   - Removed `_.collect` in favor of `_.map`
+   - Removed `_.compose` in favor of `_.flowRight`
+   - Removed `_.contains` in favor of `_.includes`
+   - Removed `_.detect` in favor of `_.find`
+   - Removed `_.foldl` in favor of `_.reduce`
+   - Removed `_.foldr` in favor of `_.reduceRight`
+   - Removed `_.include` in favor of `_.includes`
+   - Removed `_.inject` in favor of `_.reduce`
+   - Removed `_.methods` in favor of `_.functions`
+   - Removed `_.object` in favor of `_.fromPairs` or `_.zipObject`
+   - Removed `_#run` in favor of `_#value`
+   - Removed `_.select` in favor of `_.filter`
+   - Removed `_.unique` in favor of `_.uniq` instead
 
  * Performance improvements
-  - Enabled shortcut fusion for `_.at`, `_.find` & `_.findLast`
-  - Optimized match methods to avoid deep crawling if `object` & `source` identical
-  - Optimized circular reference searches
-  - Optimized `_.isEqual` to avoid stack crawls when arrays or objects are different sizes
+   - Enabled shortcut fusion for `_.at`, `_.find` & `_.findLast`
+   - Optimized match methods to avoid deep crawling if `object` & `source` identical
+   - Optimized circular reference searches
+   - Optimized `_.isEqual` to avoid stack crawls when arrays or objects are different sizes
 
  * Emoji support
-  - Added support for astral symbols, combining diacritical marks, dingbats,
-    regional indicator symbols, unicode modifiers, variation selectors, &
-    zero-width-joiners to string methods
+   - Added support for astral symbols, combining diacritical marks, dingbats,
+     regional indicator symbols, unicode modifiers, variation selectors, &
+     zero-width-joiners to string methods
 
  * Functional goodies
-  - Added [_.cond](https://lodash.com/docs#cond), [_.conforms](https://lodash.com/docs#conforms),
-    [_.flip](https://lodash.com/docs#flip), [_.nthArg](https://lodash.com/docs#nthArg),
-    [_.over](https://lodash.com/docs#over), [_.overEvery](https://lodash.com/docs#overEvery),
-    [_.overSome](https://lodash.com/docs#overSome), & [_.unary](https://lodash.com/docs#unary)
-  - Moved `lodash-fp` into `lodash` as `require('lodash/fp')` for immutable auto-curried iteratee-first data-last methods
+   - Added [_.cond](https://lodash.com/docs#cond), [_.conforms](https://lodash.com/docs#conforms),
+     [_.flip](https://lodash.com/docs#flip), [_.nthArg](https://lodash.com/docs#nthArg),
+     [_.over](https://lodash.com/docs#over), [_.overEvery](https://lodash.com/docs#overEvery),
+     [_.overSome](https://lodash.com/docs#overSome), & [_.unary](https://lodash.com/docs#unary)
+   - Moved `lodash-fp` into `lodash` as `require('lodash/fp')` for immutable auto-curried iteratee-first data-last methods
 
 ##### Other Changes
 

@@ -1,0 +1,1 @@
+Maintained by the [core team](https://github.com/orgs/lodash/people) with help from [our contributors](https://github.com/lodash/lodash/graphs/contributors).

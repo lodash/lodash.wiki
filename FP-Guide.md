@@ -26,7 +26,7 @@ fp.defaults({ 'a': 2, 'b': 2 })({ 'a': 1 });
 ```
 
 In Node.js:
-```js
+```node
 // Load the fp build.
 var fp = require('lodash/fp');
 
@@ -46,7 +46,7 @@ to convert each method.
 #### Capped Iteratee Arguments
 
 Iteratee arguments are capped to avoid gotchas with variadic iteratees.
-```js
+```node
 // The `lodash/map` iteratee receives three arguments:
 // (value, index|key, collection)
 _.map(['6', '8', '10'], parseInt);
@@ -75,7 +75,7 @@ The iteratee of `mapKeys` is capped to one argument: `(key)`
 #### Fixed Arity
 
 Methods have fixed arities to support auto-currying.
-```js
+```node
 // `lodash/padStart` accepts an optional `chars` param.
 _.padStart('a', 3, '-')
 // ➜ '--a'
@@ -143,7 +143,7 @@ Methods with a fixed arity of four:<br>
 #### No Optional Arguments
 
 Optional arguments are not supported by auto-curried methods.
-```js
+```node
 // `lodash/sortBy` accepts an optional `iteratees` param.
 _.sortBy([3, 1, 2])
 // → [1, 2, 3]
@@ -160,7 +160,7 @@ fp.sortBy('name')([{ name: 'moss' }, { name: 'jen' }, { name: 'roy' }])
 #### Rearranged Arguments
 
 Method arguments are rearranged to make composition easier.
-```js
+```node
 // `lodash/filter` is data-first iteratee-last:
 // (collection, iteratee)
 var compact = _.partial(_.filter, _, Boolean);
@@ -316,7 +316,7 @@ There are 59 method aliases:<br>
 The placeholder argument, which defaults to `_`, may be used to fill in method
 arguments in a different order. Placeholders are filled by the first available
 arguments of the curried returned function.
-```js
+```node
 // The equivalent of `2 > 5`.
 _.gt(2)(5);
 // ➜ false
@@ -336,7 +336,7 @@ on using functional composition as an alternative to method chaining.
 Although `lodash/fp` and its method modules come pre-converted, there are times
 when you may want to customize the conversion. That’s when the `convert` method
 comes in handy.
-```js
+```node
 // Every option is `true` by default.
 var _fp = fp.convert({
   // Specify capping iteratee arguments.
@@ -362,7 +362,7 @@ mapValuesWithKey(function(value, key) {
 ```
 
 Manual conversions are also possible with the `convert` module.
-```js
+```node
 var convert = require('lodash/fp/convert');
 
 // Convert by name.
@@ -380,5 +380,5 @@ var fp = convert(lodash.runInContext());
 
 ## Tooling
 
-Use [eslint-plugin-lodash-fp](https://www.npmjs.com/package/eslint-plugin-lodash-fp)
+Use [eslint-plugin-lodash-fp](https://npmjs.com/package/eslint-plugin-lodash-fp)
 to help use `lodash/fp` more efficiently.

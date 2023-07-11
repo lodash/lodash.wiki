@@ -29,6 +29,7 @@ Below are some of the ones that stand out. For a more thorough guide check out
 * Underscore `_.pluck` is Lodash `_.map`
 * Underscore `_.sortedIndex` with an iteratee is Lodash `_.sortedIndexBy`, which doesn't take a 4th (context) parameter.
 * Underscore `_.uniq` by an `iteratee` is Lodash `_.uniqBy`. `_.uniq` with the `isSorted` parameter = true is Lodash `_.sortedUniq` (or Lodash `_.sortedUniqBy` when using an iteree).
+* Underscore `_.unique` alias for `_.uniq` does not exist in Lodash
 * Underscore `_.where` is Lodash `_.filter`
 * Underscore `_.isFinite` doesn’t align with `Number.isFinite`<br>
   (e.g. `_.isFinite('1')` returns `true` in Underscore but `false` in Lodash)

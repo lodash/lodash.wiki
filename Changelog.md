@@ -3,6 +3,11 @@ Use [lodash-migrate](https://www.npmjs.com/package/lodash-migrate), [lodash-code
 [eslint-plugin-lodash](https://www.npmjs.com/package/eslint-plugin-lodash) to help migrate pre-4 lodash code to the latest release.
 
 
+## <sub>v4.17.23</sub>
+#### _January 21, 2026_ — [Diff](https://github.com/lodash/lodash/compare/4.17.21...4.17.23) — [Docs](https://github.com/lodash/lodash/blob/4.17.23/doc/README.md)
+
+  * Prevent orototype pollution Vulnerability in `_.unset` and `_.omit` functions ([CVE-2025-13465](https://github.com/advisories/GHSA-xxjr-mmjv-4gpg))
+
 ## <sub>v4.17.21</sub>
 #### _February 21, 2021_ — [Diff](https://github.com/lodash/lodash/compare/4.17.20...4.17.21) — [Docs](https://github.com/lodash/lodash/blob/4.17.21/doc/README.md)
 

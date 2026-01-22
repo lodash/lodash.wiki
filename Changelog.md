@@ -6,7 +6,7 @@ Use [lodash-migrate](https://www.npmjs.com/package/lodash-migrate), [lodash-code
 ## <sub>v4.17.23</sub>
 #### _January 21, 2026_ — [Diff](https://github.com/lodash/lodash/compare/4.17.21...4.17.23) — [Docs](https://github.com/lodash/lodash/blob/4.17.23/doc/README.md)
 
-  * Prevent orototype pollution Vulnerability in `_.unset` and `_.omit` functions ([CVE-2025-13465](https://github.com/advisories/GHSA-xxjr-mmjv-4gpg))
+  * Fix prototype pollution in `_.unset` and `_.omit` functions ([CVE-2025-13465](https://github.com/advisories/GHSA-xxjr-mmjv-4gpg))
 
 ## <sub>v4.17.21</sub>
 #### _February 21, 2021_ — [Diff](https://github.com/lodash/lodash/compare/4.17.20...4.17.21) — [Docs](https://github.com/lodash/lodash/blob/4.17.21/doc/README.md)

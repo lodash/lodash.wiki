@@ -5,18 +5,18 @@ Use [lodash-migrate](https://www.npmjs.com/package/lodash-migrate), [lodash-code
 ## <sub>v4.18.0</sub>
 #### _March 31, 2026_ — [Diff](https://github.com/lodash/lodash/compare/4.17.23...4.18.0) — [Docs](https://github.com/lodash/lodash/blob/4.18.0/doc/README.md)
 
-### Security
+#### Security
 
 **`_.unset` / `_.omit`**: Fixed prototype pollution via `constructor`/`prototype` path traversal ([GHSA-f23m-r3pf-42rh](https://github.com/lodash/lodash/security/advisories/GHSA-f23m-r3pf-42rh), [fe8d32e](https://github.com/lodash/lodash/commit/fe8d32eda854377349a4f922ab7655c8e5df9a0b)). Previously, array-wrapped path segments and primitive roots could bypass the existing guards, allowing deletion of properties from built-in prototypes. Now `constructor` and `prototype` are blocked unconditionally as non-terminal path keys, matching `baseSet`. Calls that previously returned `true` and deleted the property now return `false` and leave the target untouched.
 
 **`_.template`**: Fixed code injection via `imports` keys ([GHSA-r5fr-rjxr-66jc](https://github.com/lodash/lodash/security/advisories/GHSA-r5fr-rjxr-66jc), CVE-2026-4800, [879aaa9](https://github.com/lodash/lodash/commit/879aaa93132d78c2f8d20c60279da9f8b21576d6)). Fixes an incomplete patch for CVE-2021-23337. The `variable` option was validated against `reForbiddenIdentifierChars` but `importsKeys` was left unguarded, allowing code injection via the same `Function()` constructor sink. `imports` keys containing forbidden identifier characters now throw `"Invalid imports option passed into _.template"`.
 
-### Docs
+#### Docs
 - Add security notice for `_.template` in threat model and API docs ([#6099](https://github.com/lodash/lodash/pull/6099))
 - Document `lower > upper` behavior in `_.random` ([#6115](https://github.com/lodash/lodash/pull/6115))
 - Fix quotes in `_.compact` jsdoc ([#6090](https://github.com/lodash/lodash/pull/6090))
 
-### `lodash.*` modular packages
+#### `lodash.*` modular packages
 
 [Diff](https://github.com/lodash/lodash/pull/6157)
 

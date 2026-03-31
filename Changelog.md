@@ -15,6 +15,26 @@ Use [lodash-migrate](https://www.npmjs.com/package/lodash-migrate), [lodash-code
 - Add security notice for `_.template` in threat model and API docs ([#6099](https://github.com/lodash/lodash/pull/6099))
 - Document `lower > upper` behavior in `_.random` ([#6115](https://github.com/lodash/lodash/pull/6115))
 - Fix quotes in `_.compact` jsdoc ([#6090](https://github.com/lodash/lodash/pull/6090))
+
+### `lodash.*` modular packages
+
+[Diff](https://github.com/lodash/lodash/pull/6157)
+
+We have also regenerated and published a select number of the `lodash.*` modular packages. 
+
+These modular packages had fallen out of sync significantly from the minor/patch updates to lodash. Specifically, we have brought the following packages up to parity w/ the latest lodash release because they have had CVEs on them in the past:
+
+- [lodash.orderby](https://www.npmjs.com/package/lodash.orderby)
+- [lodash.tonumber](https://www.npmjs.com/package/lodash.tonumber)
+- [lodash.trim](https://www.npmjs.com/package/lodash.trim)
+- [lodash.trimend](https://www.npmjs.com/package/lodash.trimend)
+- [lodash.sortedindexby](https://www.npmjs.com/package/lodash.sortedindexby)
+- [lodash.zipobjectdeep](https://www.npmjs.com/package/lodash.zipobjectdeep)
+- [lodash.unset](https://www.npmjs.com/package/lodash.unset)
+- [lodash.omit](https://www.npmjs.com/package/lodash.omit)
+- [lodash.template](https://www.npmjs.com/package/lodash.template)
+
+
 ## <sub>v4.17.23</sub>
 #### _January 21, 2026_ — [Diff](https://github.com/lodash/lodash/compare/4.17.21...4.17.23) — [Docs](https://github.com/lodash/lodash/blob/4.17.23/doc/README.md)
 

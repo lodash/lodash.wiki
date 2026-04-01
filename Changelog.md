@@ -2,6 +2,22 @@ See the [v4.0.0 release notes](https://github.com/lodash/lodash/releases/tag/4.0
 Use [lodash-migrate](https://www.npmjs.com/package/lodash-migrate), [lodash-codemods](https://www.npmjs.com/package/lodash-codemods), &
 [eslint-plugin-lodash](https://www.npmjs.com/package/eslint-plugin-lodash) to help migrate pre-4 lodash code to the latest release.
 
+## <sub>v4.18.1</sub>
+#### _April 1, 2026_ — [Diff](https://github.com/lodash/lodash/compare/4.18.0...4.18.1) — [Docs](https://github.com/lodash/lodash/blob/4.18.1/doc/README.md)
+
+#### Bugs
+
+Fixes a `ReferenceError` issue in `lodash` `lodash-es` `lodash-amd` and `lodash.template` when using the `template` and `fromPairs` functions from the modular builds. See https://github.com/lodash/lodash/issues/6167#issuecomment-4165269769
+
+These defects were related to how lodash distributions are built from the main branch using https://github.com/lodash-archive/lodash-cli. When internal dependencies change inside lodash functions, equivalent updates need to be made to a mapping in the lodash-cli. (hey, it was ahead of its time once upon a time!). We know this, but we missed it in the last release. It's the kind of thing that passes in CI, but fails bc the build is not the same thing you tested.
+
+There is no diff on main for this, but you can see the diffs for each of the npm packages on their respective branches:
+
+`lodash`: https://github.com/lodash/lodash/compare/4.18.0-npm...4.18.1-npm
+`lodash-es`: https://github.com/lodash/lodash/compare/4.18.0-es...4.18.1-es
+`lodash-amd`: https://github.com/lodash/lodash/compare/4.18.0-amd...4.18.1-amd
+`lodash.template`https://github.com/lodash/lodash/compare/4.18.0-npm-packages...4.18.1-npm-packages
+
 ## <sub>v4.18.0</sub>
 #### _March 31, 2026_ — [Diff](https://github.com/lodash/lodash/compare/4.17.23...4.18.0) — [Docs](https://github.com/lodash/lodash/blob/4.18.0/doc/README.md)
 

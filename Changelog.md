@@ -13,10 +13,10 @@ These defects were related to how lodash distributions are built from the main b
 
 There is no diff on main for this, but you can see the diffs for each of the npm packages on their respective branches:
 
-`lodash`: https://github.com/lodash/lodash/compare/4.18.0-npm...4.18.1-npm
-`lodash-es`: https://github.com/lodash/lodash/compare/4.18.0-es...4.18.1-es
-`lodash-amd`: https://github.com/lodash/lodash/compare/4.18.0-amd...4.18.1-amd
-`lodash.template`https://github.com/lodash/lodash/compare/4.18.0-npm-packages...4.18.1-npm-packages
+* `lodash`: https://github.com/lodash/lodash/compare/4.18.0-npm...4.18.1-npm
+* `lodash-es`: https://github.com/lodash/lodash/compare/4.18.0-es...4.18.1-es
+* `lodash-amd`: https://github.com/lodash/lodash/compare/4.18.0-amd...4.18.1-amd
+* `lodash.template`https://github.com/lodash/lodash/compare/4.18.0-npm-packages...4.18.1-npm-packages
 
 ## <sub>v4.18.0</sub>
 #### _March 31, 2026_ — [Diff](https://github.com/lodash/lodash/compare/4.17.23...4.18.0) — [Docs](https://github.com/lodash/lodash/blob/4.18.0/doc/README.md)
